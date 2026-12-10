@@ -5,6 +5,7 @@
 \alias{ft_beep_success_error}
 \alias{ft_ntfy_success_error}
 \alias{ft_notify_success_error}
+\alias{ft_beep_notify}
 \title{Notifier functions}
 \usage{
 ft_beep_success_error(expr, success = 4, error = 2)
@@ -21,6 +22,14 @@ ft_notify_success_error(
   error = "Shit!",
   image = NULL
 )
+
+ft_beep_notify(
+  expr,
+  beep_success = 4,
+  beep_error = 2,
+  notify_success = "All Done",
+  notify_error = "Shit!"
+)
 }
 \arguments{
 \item{expr}{the expression to evaluate}
@@ -30,6 +39,14 @@ ft_notify_success_error(
 \item{error}{what to use for an error (sound or string)}
 
 \item{image}{for \code{notify}, is there a specific image to use for the graphical notification?}
+
+\item{beep_success}{what to use for success (sound)}
+
+\item{beep_error}{what to use for an error (sound)}
+
+\item{notify_success}{what string for success (string)}
+
+\item{notify_error}{what string for an error (string)}
 }
 \value{
 results of expression
@@ -53,6 +70,11 @@ if (require(beepr)) {
 
   # pipe syntax
   Sys.sleep(2) |> ft_beep_success_error()
+
+  ft_notify_success_error(Sys.sleep(2))
+
+  # wrapper around both functions, so you get visual and sound
+  ft_beep_notify(Sys.sleep(2))
 }
 
 }

@@ -2,6 +2,7 @@
 
 export(ft_add_figure_numbers)
 export(ft_add_padding)
+export(ft_beep_notify)
 export(ft_beep_success_error)
 export(ft_complexheatmap_scale)
 export(ft_data_dictionary)

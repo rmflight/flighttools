@@ -23,6 +23,11 @@
 #'
 #'   # pipe syntax
 #'   Sys.sleep(2) |> ft_beep_success_error()
+#'
+#'   ft_notify_success_error(Sys.sleep(2))
+#'
+#'   # wrapper around both functions, so you get visual and sound
+#'   ft_beep_notify(Sys.sleep(2))
 #' }
 #'
 
@@ -103,4 +108,24 @@ ft_notify_success_error = function(
   args = c("-i", image, title, notify_message)
   processx::run(ns, args)
   return(invisible(tmp))
+}
+
+#' @rdname notifier
+#'
+#' @param expr the expression to evaluate
+#' @param beep_success what to use for success (sound)
+#' @param beep_error what to use for an error (sound)
+#' @param notify_success what string for success (string)
+#' @param notify_error what string for an error (string)
+#'
+#' @export
+ft_beep_notify = function(
+  expr,
+  beep_success = 4,
+  beep_error = 2,
+  notify_success = "All Done",
+  notify_error = "Shit!"
+) {
+  ft_beep_success_error(expr, success = beep_success, error = beep_error) |>
+    ft_notify_success_error(success = notify_success, error = notify_error)
 }
