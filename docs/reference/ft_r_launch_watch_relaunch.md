@@ -42,7 +42,7 @@ ft_r_launch_watch_relaunch(
 - ...:
 
   other arguments passed to
-  [`sys::exec_background`](https://jeroen.r-universe.dev/sys/reference/exec.html)
+  [`sys::exec_background`](https://rdrr.io/pkg/sys/man/exec.html)
 
 ## Value
 
@@ -55,7 +55,7 @@ passes it via `std_in`.
 
 ## See also
 
-[`sys::r_background()`](https://jeroen.r-universe.dev/sys/reference/exec_r.html),
+[`sys::r_background()`](https://rdrr.io/pkg/sys/man/exec_r.html),
 [`ps::ps_status()`](https://ps.r-lib.org/reference/ps_status.html)
 
 Other 'Analysis':

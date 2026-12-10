@@ -87,4 +87,5 @@
 - [`ft_beep_success_error()`](https://rmflight.github.io/flighttools/reference/notifier.md)
   [`ft_ntfy_success_error()`](https://rmflight.github.io/flighttools/reference/notifier.md)
   [`ft_notify_success_error()`](https://rmflight.github.io/flighttools/reference/notifier.md)
+  [`ft_beep_notify()`](https://rmflight.github.io/flighttools/reference/notifier.md)
   : Notifier functions

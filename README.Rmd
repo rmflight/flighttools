@@ -44,6 +44,7 @@ ft_*_success_error(code_to_evaluate)
 - `ft_beep_success_error`: plays a sound from `beepr` if code is successful, a different one if there is an error;
 - `ft_notify_success_error`: creates a visual notification using `notify-send` on linux;
 - `ft_ntfy_success_error`: sends a network notification using the `ntfy` [package](https://github.com/jonocarroll/ntfy).
+- `ft_beep_notify`: wraps `ft_beep_success_error` and `ft_notify_success_error` called in tandem to give a sound and visual notification that your code is done.
 
 I typically use these when I am running a long function, or when I am running `targets` pipelines.
 What is really nice, is they take whatever R code you supply, evaluate it, and then check if the code errored.

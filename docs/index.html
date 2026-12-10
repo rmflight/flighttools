@@ -22,7 +22,7 @@
 
     <a class="navbar-brand me-2" href="index.html">flighttools</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.48</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.51</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -81,6 +81,8 @@
 <code>ft_notify_success_error</code>: creates a visual notification using <code>notify-send</code> on linux;</li>
 <li>
 <code>ft_ntfy_success_error</code>: sends a network notification using the <code>ntfy</code> <a href="https://github.com/jonocarroll/ntfy" class="external-link">package</a>.</li>
+<li>
+<code>ft_beep_notify</code>: wraps <code>ft_beep_success_error</code> and <code>ft_notify_success_error</code> called in tandem to give a sound and visual notification that your code is done.</li>
 </ul>
 <p>I typically use these when I am running a long function, or when I am running <code>targets</code> pipelines. What is really nice, is they take whatever R code you supply, evaluate it, and then check if the code errored. If it didn’t error, it just returns the results. If it errored, it tells you, by changing the notification, and then returns the results.</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">

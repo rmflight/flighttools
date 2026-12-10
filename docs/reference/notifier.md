@@ -20,6 +20,14 @@ ft_notify_success_error(
   error = "Shit!",
   image = NULL
 )
+
+ft_beep_notify(
+  expr,
+  beep_success = 4,
+  beep_error = 2,
+  notify_success = "All Done",
+  notify_error = "Shit!"
+)
 ```
 
 ## Arguments
@@ -40,6 +48,22 @@ ft_notify_success_error(
 
   for `notify`, is there a specific image to use for the graphical
   notification?
+
+- beep_success:
+
+  what to use for success (sound)
+
+- beep_error:
+
+  what to use for an error (sound)
+
+- notify_success:
+
+  what string for success (string)
+
+- notify_error:
+
+  what string for an error (string)
 
 ## Value
 
@@ -64,6 +88,11 @@ if (require(beepr)) {
 
   # pipe syntax
   Sys.sleep(2) |> ft_beep_success_error()
+
+  ft_notify_success_error(Sys.sleep(2))
+
+  # wrapper around both functions, so you get visual and sound
+  ft_beep_notify(Sys.sleep(2))
 }
 #> Loading required package: beepr
 #> Warning: there is no package called ‘beepr’

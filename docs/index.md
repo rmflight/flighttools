@@ -40,6 +40,9 @@ ft_*_success_error(code_to_evaluate)
   `notify-send` on linux;
 - `ft_ntfy_success_error`: sends a network notification using the `ntfy`
   [package](https://github.com/jonocarroll/ntfy).
+- `ft_beep_notify`: wraps `ft_beep_success_error` and
+  `ft_notify_success_error` called in tandem to give a sound and visual
+  notification that your code is done.
 
 I typically use these when I am running a long function, or when I am
 running `targets` pipelines. What is really nice, is they take whatever
